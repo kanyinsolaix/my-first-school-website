@@ -1,0 +1,229 @@
+header {
+    display: flex;
+    height: 70px;
+     box-shadow:  0px 10px 20px black;
+}
+
+.logo {
+    height: 60px;
+    width: 60px;
+    margin-left: 50px;
+    margin-top: 10px;
+}
+
+nav  {
+
+    display: flex;
+   
+}
+
+.list {
+    margin-top: 30px;
+    margin-left: 120px;
+}
+
+  a:hover{
+    color: red;
+}
+
+a  {
+    margin-left: 20px;
+    color: grey;
+    font-size: 15px;
+    font-weight: bold;
+    font-family: sans-serif;
+    text-decoration: none;
+    transition: all 0.3 ease;
+}
+
+.home {
+    color: red;
+    font-family: sans-serif;
+}
+
+.search {
+    height: 70px;
+    width: 100px;
+    margin-left: 120px;
+    margin-top: 0px;
+    padding-top: 0px;
+    border-radius: 100px;
+
+}
+
+section {
+    background-image: url(frthimg.jpg);
+    height: 400px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.text {
+    padding-top: 50px;
+    color: white;
+    font-family: sans-serif;
+}
+
+h3 {
+    font-size: 30px;
+    font-weight: bold;
+    font-family: sans-serif;
+}
+
+h1 {
+    font-size: 40px;
+    font-weight: bold;
+    font-family: sans-serif;
+}
+
+button {
+    background-color: red;
+    padding: 12px 12px;
+    border-radius: 100px;
+    border: none;
+    margin-top: 20px;
+    color: white;
+    font-family: sans-serif;
+}
+
+.flex {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-family: sans-serif;
+    font-size: 15px;
+}
+
+.offers {
+    background-color: rgb(34, 34, 34);
+    margin-left: 40px;
+    color: white;
+    margin-top: 20px;
+    width: 170px;
+    border-radius: 10px;
+}
+
+.boldtxt {
+    margin-left: 7px;
+    font-size: 19px;
+    font-weight: bold;
+    font-family: sans-serif;
+}
+
+.content {
+    margin-left: 20px;
+    font-size: 10px;
+    font-family: sans-serif;
+}
+
+.imgtxt {
+    display: flex;
+    margin-top: 70px;
+    margin-left: 100px;
+    font-family: sans-serif;
+}
+
+.paragraph {
+    color: grey;
+    font-size: 13px;
+    font-weight: 40px;
+    font-family: sans-serif;
+}
+
+.image {
+    height: 40px;
+}
+
+.fleximage {
+    height: 70px;
+    width: 70px;
+    margin-top: 40px;
+    display: flex;
+    border-radius: 100px;
+}
+
+.img {
+    margin-left: 80px;
+}
+
+.mytext {
+    display: flex;
+    font-size: 10px;
+    margin-top: 10px;
+    font-family: sans-serif;
+}
+
+.txt {
+    font-weight: bold;
+    font-family: sans-serif;
+}
+
+.last {
+    background-color: aliceblue;
+    margin-top: 100px;
+    text-align: center;
+
+}
+
+.lxttxt {
+    font-weight: bold;
+    padding: 23px;
+    font-family: sans-serif;
+}
+
+.lastimgs {
+    margin-left: 120px;
+    display: flex;
+    height: 250px;
+    width: 250px;
+
+
+}
+
+.lxli {
+    margin-left: 40px;
+    font-family: sans-serif;
+}
+
+.aboutus {
+    display: flex;
+}
+
+.sndlogo {
+    height: 300px;
+    margin-top: 40px;
+    margin-left: 240px;
+}
+
+.aboutustxt {
+    margin-top: 150px;
+    margin-left: 70px;
+    font-weight: bold;
+    font-family: sans-serif;
+}
+
+.abt {
+    height: 30px;
+    margin-left: 30px;
+    border-radius: 100px;
+    border: 2px solid red;
+}
+footer{
+    
+background-color: rgb(26, 25, 25);
+}
+.footer{
+    display: flex;
+   
+    
+}
+
+ul li{
+    list-style-type: none;
+    color: white;
+    margin-left: 120px;
+    margin-top: 10px;
+}
